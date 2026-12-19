@@ -24,6 +24,6 @@ end
 
 group :tools do
   gem "amazing_print", "~> 3.0"
-  gem "debug", "~> 1.11"
+  gem "debug", "~> 1.13"
   gem "repl_type_completor", "~> 0.1"
 end
