@@ -10,7 +10,7 @@ RSpec.describe IRB::Kit::Handlers::Abstract do
       expectation = proc { handler.call }
 
       expect(&expectation).to raise_error(
-        NoMethodError,
+        AbstractMethodError,
         "`#{described_class}#call []` must be implemented."
       )
     end
